@@ -1,16 +1,9 @@
 /**
  * ============================================================================
- * SPARSH PARWANI — PORTFOLIO DATA & INTERACTION ENGINE (app.js)
+ * SPARSH PARWANI - PORTFOLIO DATA & INTERACTION ENGINE (app.js)
  * ============================================================================
  */
 
-const PORTFOLIO_CONFIG = {
-    showUpcomingProjects: false
-};
-
-/* ----------------------------------------------------------------------------
-   1. TECH STACK DATA
-   ---------------------------------------------------------------------------- */
 const STACK_DATA = [
     {
         id: 'frontend',
@@ -106,13 +99,10 @@ const STACK_DATA = [
     }
 ];
 
-/* ----------------------------------------------------------------------------
-   2. EXPERIENCE & LEADERSHIP DATA
-   ---------------------------------------------------------------------------- */
 const EXPERIENCE_DATA = [
     {
         period: '2026 - Present',
-        role: 'Core Member — UI/UX & Frontend Development',
+        role: 'Core Member - UI/UX & Frontend Development',
         organization: 'Nexverse (IITM)',
         location: 'New Delhi, India',
         badge: 'LEADERSHIP · WEB DEV',
@@ -139,9 +129,6 @@ const EXPERIENCE_DATA = [
     }
 ];
 
-/* ----------------------------------------------------------------------------
-   3. PROJECTS DATA (Both Full-Width Horizontal Cards)
-   ---------------------------------------------------------------------------- */
 const PROJECTS_DATA = [
     {
         id: 'spanrail',
@@ -152,13 +139,13 @@ const PROJECTS_DATA = [
         categoryLabel: 'FLAGSHIP · NEXT.JS 15 + WEBGL2',
         badgeClass: 'badge-mint',
         year: '2026',
-        title: 'Spanrail — AI Agent Observability & Inline Guardrail Platform',
+        title: 'Spanrail - AI Agent Observability & Inline Guardrail Platform',
         shortSummary:
             'Product-as-hero B2B SaaS platform coupling an interactive trace-simulation sandbox to a real-time 3D NeuralBrain mesh, custom WebGL2 RGBA16F shader background, WCAG 2.2 AA dark system, and dedicated Phone/Tablet/Desktop layouts.',
         thumbnail: 'assets/spanrail-hero.jpg',
         thumbContain: false,
         metrics: [
-            { value: '0.4s / 1.0s', label: 'Desktop / Mobile LCP · 0.002–0.008 CLS' },
+            { value: '0.4s / 1.0s', label: 'Desktop / Mobile LCP · 0.002-0.008 CLS' },
             { value: '0 alloc/f', label: 'WebGL2 RGBA16F · >= 4.65:1 WCAG AA' }
         ],
         tags: ['Next.js 15', 'React 19', 'TypeScript', 'WebGL2 / R3F', 'Tailwind v4', 'WCAG 2.2 AA'],
@@ -188,7 +175,7 @@ const PROJECTS_DATA = [
         thumbContain: true,
         metrics: [
             { value: '67% Fewer', label: 'D-Pad Inputs to Quick Settings (6 -> 2)' },
-            { value: '2–3 Inputs', label: 'Continue Watching & Your Apps Access' }
+            { value: '2-3 Inputs', label: 'Continue Watching & Your Apps Access' }
         ],
         tags: ['Figma Auto-Layout', 'Figma Variables', '10-Foot UI', 'Heuristic UX Audit', 'Interactive Prototype'],
         links: {
@@ -227,7 +214,7 @@ const PROJECTS_DATA = [
                 {
                     metric: 'Task 2: Reach Continue Watching & Your Apps',
                     original: '4+ D-Pad inputs past promo banners',
-                    redesign: '2–3 D-Pad inputs directly below hero',
+                    redesign: '2-3 D-Pad inputs directly below hero',
                     impact: 'Immediate Above-Fold Access'
                 },
                 {
@@ -244,7 +231,7 @@ const PROJECTS_DATA = [
                 },
                 {
                     title: '02. Elevated Continue Watching & Your Apps Priority',
-                    body: 'Positioned the two highest-frequency daily rows directly underneath the hero banner so returning viewers resume playback within 2–3 clicks.'
+                    body: 'Positioned the two highest-frequency daily rows directly underneath the hero banner so returning viewers resume playback within 2-3 clicks.'
                 },
                 {
                     title: '03. Native Sponsored Cards & Focus-State Metadata',
@@ -256,7 +243,7 @@ const PROJECTS_DATA = [
                 { title: '2. Native Sponsored Content Integration', caption: 'Mitigates banner blindness by integrating promoted titles inside organic discovery rows.', url: 'https://raw.githubusercontent.com/Sparsh-Parwani/google-tv-redesign/main/Screens/2.%20Sponsored.jpg' },
                 { title: '3. Elevated Continue Watching Row', caption: 'Immediate playback resumption with progress indicators and episode context.', url: 'https://raw.githubusercontent.com/Sparsh-Parwani/google-tv-redesign/main/Screens/3.%20cont%20watching.jpg' },
                 { title: '4. Quick-Access Your Apps Strip', caption: 'High-contrast launcher row elevated for fast daily streaming access.', url: 'https://raw.githubusercontent.com/Sparsh-Parwani/google-tv-redesign/main/Screens/4.%20Your%20apps.png' },
-                { title: '5. Top Movies For You — Focus-State Metadata', caption: 'Instant ratings, release year, and genre pills on focus without leaving Home.', url: 'https://raw.githubusercontent.com/Sparsh-Parwani/google-tv-redesign/main/Screens/5.%20Top%20movies%20for%20you.jpg' },
+                { title: '5. Top Movies For You - Focus-State Metadata', caption: 'Instant ratings, release year, and genre pills on focus without leaving Home.', url: 'https://raw.githubusercontent.com/Sparsh-Parwani/google-tv-redesign/main/Screens/5.%20Top%20movies%20for%20you.jpg' },
                 { title: '6. Top Shows For You', caption: 'Structured episodic discovery with crisp typographic hierarchy.', url: 'https://raw.githubusercontent.com/Sparsh-Parwani/google-tv-redesign/main/Screens/6.%20Top%20shows%20for%20you.jpg' },
                 { title: '7. Browse by Genre Matrix', caption: 'Scannable spatial genre tiles calibrated for fast D-Pad traversal.', url: 'https://raw.githubusercontent.com/Sparsh-Parwani/google-tv-redesign/main/Screens/7.%20Browse%20by%20genre.jpg' },
                 { title: '8. Seasonal & Curated Collections', caption: 'Editorial collection rows balancing visual impact and living-room legibility.', url: 'https://raw.githubusercontent.com/Sparsh-Parwani/google-tv-redesign/main/Screens/8.%20Pride%20month%20celebration.jpg' }
@@ -265,70 +252,22 @@ const PROJECTS_DATA = [
     }
 ];
 
-/* ----------------------------------------------------------------------------
-   4. DEDICATED README-INSPIRED SPANRAIL CASE STUDY BUILDER
-   ---------------------------------------------------------------------------- */
 function buildSpanrailCaseStudyHtml(project) {
     const links = project.links;
     const scorecard = [
-        {
-            pillar: 'CI & Strict Type Safety',
-            result: '13/13 routes · 0 TS errors (strict) · 0 lint warnings',
-            proof: 'GitHub Actions CI (tsc --noEmit + next build)'
-        },
-        {
-            pillar: 'Route JS Footprint',
-            result: '59.9 kB home (216 kB FLJS) · 1.28 kB /docs · 192 B static RSC · 136 B /404, robots, sitemap',
-            proof: 'Server Component shells + post-LCP WebGL2/R3F & async LazyMotion'
-        },
-        {
-            pillar: 'WCAG 2.2 AA & Keyboard',
-            result: '>= 4.65:1 floor (18.01:1 primary · 7.26:1 secondary) · SC 2.1.4 Alt shortcuts · SC 2.4.11 scroll padding',
-            proof: 'Computed contrast matrix from src/app/globals.css + PageShellEffects.tsx'
-        },
-        {
-            pillar: 'WebGL2 / 3D Frame Hygiene',
-            result: '0 per-frame heap allocs · max 1 context <768px (dpr <= 1.25) · software-WebGL & Brave safe',
-            proof: 'GhostFibers.tsx (failIfMajorPerformanceCaveat + pure-JS hex) & NeuralBrain.tsx'
-        },
-        {
-            pillar: 'Zero-CLS & Real-Device QA',
-            result: '0.002 desktop / 0.008 mobile CLS · 0px button-swap shift · 44px touch targets (pointer: fine)',
-            proof: 'Verified on OnePlus 12R (~3x AMOLED), 820x1180 tablet & 1920x1080 Intel Iris Xe'
-        }
+        { pillar: 'CI & Strict Type Safety', result: '13/13 routes · 0 TS errors (strict) · 0 lint warnings', proof: 'GitHub Actions CI (tsc --noEmit + next build)' },
+        { pillar: 'Route JS Footprint', result: '59.9 kB home (216 kB FLJS) · 1.28 kB /docs · 192 B static RSC · 136 B /404, robots, sitemap', proof: 'Server Component shells + post-LCP WebGL2/R3F & async LazyMotion' },
+        { pillar: 'WCAG 2.2 AA & Keyboard', result: '>= 4.65:1 floor (18.01:1 primary · 7.26:1 secondary) · SC 2.1.4 Alt shortcuts · SC 2.4.11 scroll padding', proof: 'Computed contrast matrix from src/app/globals.css + PageShellEffects.tsx' },
+        { pillar: 'WebGL2 / 3D Frame Hygiene', result: '0 per-frame heap allocs · max 1 context <768px (dpr <= 1.25) · software-WebGL & Brave safe', proof: 'GhostFibers.tsx (failIfMajorPerformanceCaveat + pure-JS hex) & NeuralBrain.tsx' },
+        { pillar: 'Zero-CLS & Real-Device QA', result: '0.002 desktop / 0.008 mobile CLS · zero-shift Copy swaps · 44px touch targets (pointer: fine)', proof: 'Verified on OnePlus 12R (~3x AMOLED), 820x1180 tablet & 1920x1080 Intel Iris Xe' }
     ];
 
     const compatMatrix = [
-        {
-            area: 'Navigation, Docks & Toasts',
-            phone: '56px bar + backdrop drawer (overscroll-contain); MobileBottomDock hides over #pricing & #demo; top-center toasts',
-            tablet: 'Balanced 1fr_auto_1fr nav (px-3 links) + 44px touch targets via @media (pointer: fine)',
-            desktop: 'Centered 1fr_auto_1fr nav + bottom-right toasts + Alt+M / Alt+1/2 shortcuts'
-        },
-        {
-            area: 'WebGL & 3D Budget',
-            phone: 'Max 1 WebGL context (GhostFibers skipped <768px), NeuralBrain dpr <= 1.25, 128x128 mipmap sprites & onPointerCancel',
-            tablet: 'Dual-layer (GhostFibers + NeuralBrain, dpr <= 1.5)',
-            desktop: 'Dual-layer native VSync + hardware GPU guard (failIfMajorPerformanceCaveat: true)'
-        },
-        {
-            area: 'Capabilities & Code',
-            phone: '2x2 all-visible selector + vertical <Pipeline> + code-header zero-shift Copy (grid-area: 1/1)',
-            tablet: '2x2 all-visible selector + horizontal <Pipeline> + zero-shift Copy',
-            desktop: '5/7 vertical hairline index + interactive showcase stage'
-        },
-        {
-            area: 'Comparison & Stats',
-            phone: 'Stacked vertical metric cards (PairedBars) + 2x3 tap-to-toggle StatsBand (@media (hover: hover) gated)',
-            tablet: 'Full-fit horizontal PairedBars ledger + 2x3 StatsBand',
-            desktop: 'Full 3-column PairedBars ledger + 3x2 StatsBand with hover/focus swap'
-        },
-        {
-            area: 'Typography & Forms',
-            phone: 'Modular mobile scale (13.5–14px leads, 12.5px cards, 11.5–12px muted AA); >=16px inputs; scroll-padding-bottom: 92px',
-            tablet: 'Mid-tier scale (14px leads, 13px cards, 12px helpers)',
-            desktop: 'Full editorial scale (16–17px leads, 14.5px cards, 12.5–13px helpers)'
-        }
+        { area: 'Navigation, Docks & Toasts', phone: '56px bar + backdrop drawer (overscroll-contain); MobileBottomDock hides over #pricing & #demo; top-center toasts', tablet: 'Balanced 1fr_auto_1fr nav (px-3 links) + 44px touch targets via @media (pointer: fine)', desktop: 'Centered 1fr_auto_1fr nav + bottom-right toasts + Alt+M / Alt+1/2 shortcuts' },
+        { area: 'WebGL & 3D Budget', phone: 'Max 1 WebGL context (GhostFibers skipped <768px), NeuralBrain dpr <= 1.25, 128x128 mipmap sprites & onPointerCancel', tablet: 'Dual-layer (GhostFibers + NeuralBrain, dpr <= 1.5)', desktop: 'Dual-layer native VSync + hardware GPU guard (failIfMajorPerformanceCaveat: true)' },
+        { area: 'Capabilities & Code', phone: '2x2 all-visible selector + vertical <Pipeline> + code-header zero-shift Copy (grid-area: 1/1)', tablet: '2x2 all-visible selector + horizontal <Pipeline> + zero-shift Copy', desktop: '5/7 vertical hairline index + interactive showcase stage' },
+        { area: 'Comparison & Stats', phone: 'Stacked vertical metric cards (PairedBars) + 2x3 tap-to-toggle StatsBand (@media (hover: hover) gated)', tablet: 'Full-fit horizontal PairedBars ledger + 2x3 StatsBand', desktop: 'Full 3-column PairedBars ledger + 3x2 StatsBand with hover/focus swap' },
+        { area: 'Typography & Forms', phone: 'Modular mobile scale (13.5-14px leads, 12.5px cards, 11.5-12px muted AA); >=16px inputs; scroll-padding-bottom: 92px', tablet: 'Mid-tier scale (14px leads, 13px cards, 12px helpers)', desktop: 'Full editorial scale (16-17px leads, 14.5px cards, 12.5-13px helpers)' }
     ];
 
     const tokens = [
@@ -353,14 +292,13 @@ function buildSpanrailCaseStudyHtml(project) {
     </aside>
 
     <div class="cs-main-article">
-      <!-- 01. HERO + 1080P 60FPS WALKTHROUGH -->
       <header id="cs-sec-overview" class="cs-hero-banner">
         <div class="bento-card-top">
           <span class="pill-badge badge-mint">${project.categoryLabel}</span>
           <span class="mono-caption">2026</span>
         </div>
 
-        <h1 id="cs-title" class="heading-section">Spanrail — Interactive AI Agent Observability &amp; Inline Guardrails</h1>
+        <h1 id="cs-title" class="heading-section">Spanrail - Interactive AI Agent Observability &amp; Inline Guardrails</h1>
         <p class="body-copy">
           Dual-layer WebGL2 + React Three Fiber spatial stage, deterministic product-as-hero trace sandboxes, WCAG 2.2 AA dark design system, and dedicated Phone / Tablet / Desktop UX architectures built with Next.js 15, React 19, and strict TypeScript.
         </p>
@@ -377,15 +315,7 @@ function buildSpanrailCaseStudyHtml(project) {
             <span class="pill-badge badge-blue">8.5s LIVE WALKTHROUGH · 1080P 60FPS</span>
             <span class="mono-caption">Frame-0 load · Guardrail toggles · 3D NeuralBrain coupling</span>
           </div>
-          <video
-            class="cs-benchmark-video"
-            controls
-            playsinline
-            muted
-            loop
-            preload="metadata"
-            poster="assets/spanrail-hero.jpg"
-          >
+          <video class="cs-benchmark-video" controls playsinline muted loop preload="metadata" poster="assets/spanrail-hero.jpg">
             <source src="assets/spanrail-demo.mp4" type="video/mp4" />
             Your browser does not support HTML5 video.
           </video>
@@ -395,31 +325,18 @@ function buildSpanrailCaseStudyHtml(project) {
         </div>
 
         <div class="cs-meta-strip">
-          <div>
-            <span class="eyebrow-label text-muted">ROLE</span>
-            <p class="caption-copy" style="color: var(--text-primary);">Frontend Design Engineer</p>
-          </div>
-          <div>
-            <span class="eyebrow-label text-muted">CORE STACK</span>
-            <p class="caption-copy" style="color: var(--text-primary);">Next.js 15 · React 19 · WebGL2 · R3F</p>
-          </div>
-          <div>
-            <span class="eyebrow-label text-muted">REAL-DEVICE QA</span>
-            <p class="caption-copy" style="color: var(--text-primary);">OnePlus 12R · Tablet · Iris Xe · Brave</p>
-          </div>
-          <div>
-            <span class="eyebrow-label text-muted">ROUTES &amp; CI</span>
-            <p class="caption-copy" style="color: var(--accent-mint);">13 Routes · GitHub Actions CI</p>
-          </div>
+          <div><span class="eyebrow-label text-muted">ROLE</span><p class="caption-copy" style="color: var(--text-primary);">Frontend Design Engineer</p></div>
+          <div><span class="eyebrow-label text-muted">CORE STACK</span><p class="caption-copy" style="color: var(--text-primary);">Next.js 15 · React 19 · WebGL2 · R3F</p></div>
+          <div><span class="eyebrow-label text-muted">REAL-DEVICE QA</span><p class="caption-copy" style="color: var(--text-primary);">OnePlus 12R · Tablet · Iris Xe · Brave</p></div>
+          <div><span class="eyebrow-label text-muted">ROUTES &amp; CI</span><p class="caption-copy" style="color: var(--accent-mint);">13 Routes · GitHub Actions CI</p></div>
         </div>
       </header>
 
-      <!-- 02. VERIFIED PERFORMANCE, ACCESSIBILITY & ENGINEERING PROOF -->
       <section id="cs-sec-proof" class="cs-section-card" aria-labelledby="cs-proof-heading">
         <span class="eyebrow-label text-accent-mint">02 / VERIFIED PERFORMANCE, ACCESSIBILITY &amp; PROOF</span>
         <h2 id="cs-proof-heading" class="heading-card">Production PageSpeed Proof &amp; Engineering Scorecard</h2>
         <p class="body-copy">
-          Every figure below comes directly from the live Vercel deployment (<code>spanrail.vercel.app</code>), real <code>next build</code> output, and mathematical contrast verification — click either PageSpeed screenshot to inspect Google’s archived report directly.
+          Every figure below comes directly from the live Vercel deployment (<code>spanrail.vercel.app</code>), real <code>next build</code> output, and mathematical contrast verification. Click either PageSpeed screenshot to inspect Google’s archived report directly.
         </p>
 
         <div class="cs-screen-grid-2">
@@ -428,7 +345,7 @@ function buildSpanrailCaseStudyHtml(project) {
               <img src="https://raw.githubusercontent.com/Sparsh-Parwani/spanrail/main/docs/media/lighthouse-desktop.png" alt="PageSpeed Insights Desktop report for Spanrail" loading="lazy" />
             </a>
             <figcaption style="padding: 4px;">
-              <strong class="heading-card-sm" style="display: block;">PageSpeed Insights — Desktop</strong>
+              <strong class="heading-card-sm" style="display: block;">PageSpeed Insights - Desktop</strong>
               <span class="caption-copy">0.4s LCP · 0.002 CLS · <a href="${links.psiDesktop}" target="_blank" rel="noopener noreferrer" style="color: var(--accent-blue);">Open live Desktop audit ↗</a></span>
             </figcaption>
           </figure>
@@ -438,7 +355,7 @@ function buildSpanrailCaseStudyHtml(project) {
               <img src="https://raw.githubusercontent.com/Sparsh-Parwani/spanrail/main/docs/media/lighthouse-mobile.png" alt="PageSpeed Insights Mobile report for Spanrail" loading="lazy" />
             </a>
             <figcaption style="padding: 4px;">
-              <strong class="heading-card-sm" style="display: block;">PageSpeed Insights — Mobile</strong>
+              <strong class="heading-card-sm" style="display: block;">PageSpeed Insights - Mobile</strong>
               <span class="caption-copy">1.0s LCP · 0.008 CLS · <a href="${links.psiMobile}" target="_blank" rel="noopener noreferrer" style="color: var(--accent-blue);">Open live Mobile audit ↗</a></span>
             </figcaption>
           </figure>
@@ -447,44 +364,30 @@ function buildSpanrailCaseStudyHtml(project) {
         <div class="cs-table-wrap">
           <table class="cs-benchmark-table">
             <thead>
-              <tr>
-                <th>Engineering Pillar</th>
-                <th>Verified Result</th>
-                <th>Verifiable Proof</th>
-              </tr>
+              <tr><th>Engineering Pillar</th><th>Verified Result</th><th>Verifiable Proof</th></tr>
             </thead>
             <tbody>
-              ${scorecard
-            .map(
-                (row) => `
+              ${scorecard.map((row) => `
                 <tr>
                   <td><strong>${row.pillar}</strong></td>
                   <td class="text-accent-blue"><strong>${row.result}</strong></td>
                   <td class="text-muted">${row.proof}</td>
-                </tr>
-              `
-            )
-            .join('')}
+                </tr>`).join('')}
             </tbody>
           </table>
         </div>
 
         <div class="cs-mobile-benchmarks">
-          ${scorecard
-            .map(
-                (row) => `
-              <div class="cs-mob-bench-card">
-                <strong style="color: var(--text-primary); font-size: 0.9rem;">${row.pillar}</strong>
-                <strong class="text-accent-blue" style="font-size: 0.82rem;">${row.result}</strong>
-                <span class="text-muted" style="font-size: 0.78rem;">${row.proof}</span>
-              </div>
-            `
-            )
-            .join('')}
+          ${scorecard.map((row) => `
+            <div class="cs-mob-bench-card">
+              <strong style="color: var(--text-primary); font-size: 0.9rem;">${row.pillar}</strong>
+              <strong class="text-accent-blue" style="font-size: 0.82rem;">${row.result}</strong>
+              <span class="text-muted" style="font-size: 0.78rem;">${row.proof}</span>
+            </div>`).join('')}
         </div>
 
         <details class="cs-proof-drawer">
-          <summary>Proof 1 — Production Build Manifest (Next.js 15.5.29 · 13/13 Routes)</summary>
+          <summary>Proof 1 - Production Build Manifest (Next.js 15.5.29 · 13/13 Routes)</summary>
           <pre class="cs-code-terminal"> ✓ Compiled successfully in 5.4s
  ✓ Linting and checking validity of types
  ✓ Collecting page data
@@ -506,42 +409,29 @@ Route (app)                                 Size  First Load JS
         </details>
 
         <details class="cs-proof-drawer">
-          <summary>Proof 2 — Computed WCAG 2.2 Contrast Matrix (src/app/globals.css)</summary>
+          <summary>Proof 2 - Computed WCAG 2.2 Contrast Matrix (src/app/globals.css)</summary>
           <div style="overflow-x: auto;">
             <table class="cs-benchmark-table">
               <thead>
-                <tr>
-                  <th>Ink Token</th>
-                  <th>Hex</th>
-                  <th>On Canvas (#050b0f)</th>
-                  <th>On Surface (#0c161c)</th>
-                  <th>On Subtle (#14232b)</th>
-                  <th>Grade</th>
-                </tr>
+                <tr><th>Ink Token</th><th>Hex</th><th>On Canvas (#050b0f)</th><th>On Surface (#0c161c)</th><th>On Subtle (#14232b)</th><th>Grade</th></tr>
               </thead>
               <tbody>
                 <tr>
                   <td><strong>--ink-primary</strong></td>
                   <td class="mono-caption"><span class="cs-token-dot" style="display:inline-block;vertical-align:middle;margin-right:6px;background:#f0f5f7;"></span>#f0f5f7</td>
-                  <td><strong>18.01:1</strong></td>
-                  <td><strong>16.66:1</strong></td>
-                  <td><strong>14.64:1</strong></td>
+                  <td><strong>18.01:1</strong></td><td><strong>16.66:1</strong></td><td><strong>14.64:1</strong></td>
                   <td><span class="net-impact-badge">AAA</span></td>
                 </tr>
                 <tr>
                   <td><strong>--ink-secondary</strong></td>
                   <td class="mono-caption"><span class="cs-token-dot" style="display:inline-block;vertical-align:middle;margin-right:6px;background:#93a6b1;"></span>#93a6b1</td>
-                  <td><strong>7.85:1</strong></td>
-                  <td><strong>7.26:1</strong></td>
-                  <td><strong>6.38:1</strong></td>
+                  <td><strong>7.85:1</strong></td><td><strong>7.26:1</strong></td><td><strong>6.38:1</strong></td>
                   <td><span class="net-impact-badge">AAA / AA+</span></td>
                 </tr>
                 <tr>
                   <td><strong>--ink-muted</strong></td>
                   <td class="mono-caption"><span class="cs-token-dot" style="display:inline-block;vertical-align:middle;margin-right:6px;background:#788d99;"></span>#788d99</td>
-                  <td><strong>5.72:1</strong></td>
-                  <td><strong>5.29:1</strong></td>
-                  <td><strong>4.65:1</strong></td>
+                  <td><strong>5.72:1</strong></td><td><strong>5.29:1</strong></td><td><strong>4.65:1</strong></td>
                   <td><span class="net-impact-badge">AA (&gt;=4.5:1)</span></td>
                 </tr>
               </tbody>
@@ -550,7 +440,6 @@ Route (app)                                 Size  First Load JS
         </details>
       </section>
 
-      <!-- 03. DESKTOP DESIGN CRAFT & INTERACTIVE UX -->
       <section id="cs-sec-desktop" class="cs-section-card" aria-labelledby="cs-desk-heading">
         <span class="eyebrow-label text-accent-purple">03 / DESIGN CRAFT &amp; INTERACTIVE PRODUCT UX (1440×900)</span>
         <h2 id="cs-desk-heading" class="heading-card">Perceptual Dark System &amp; Reconciled Telemetry Interfaces</h2>
@@ -574,16 +463,7 @@ Route (app)                                 Size  First Load JS
         </div>
 
         <div class="cs-token-strip" aria-label="Spanrail color tokens">
-          ${tokens
-            .map(
-                (t) => `
-              <span class="cs-token-pill">
-                <span class="cs-token-dot" style="background: ${t.hex};"></span>
-                <span>${t.name} · ${t.hex}</span>
-              </span>
-            `
-            )
-            .join('')}
+          ${tokens.map((t) => `<span class="cs-token-pill"><span class="cs-token-dot" style="background: ${t.hex};"></span><span>${t.name} · ${t.hex}</span></span>`).join('')}
         </div>
 
         <ul class="cs-craft-list">
@@ -593,12 +473,11 @@ Route (app)                                 Size  First Load JS
         </ul>
       </section>
 
-      <!-- 04. MULTI-DEVICE COMPATIBILITY & ONEPLUS 12R MOBILE-NATIVE UX -->
       <section id="cs-sec-mobile" class="cs-section-card" aria-labelledby="cs-mob-heading">
         <span class="eyebrow-label text-accent-yellow">04 / MULTI-DEVICE COMPATIBILITY &amp; MOBILE-NATIVE UX</span>
         <h2 id="cs-mob-heading" class="heading-card">Dedicated Phone, Tablet &amp; Desktop Interaction Architectures</h2>
         <p class="body-copy">
-          Instead of shrinking desktop grids onto phones, every interactive widget swaps to a native touch architecture across Phone (<code>320–767px</code>, verified on OnePlus 12R), Tablet (<code>768–1023px</code>, <code>820×1180</code>), and Desktop (<code>&gt;=1024px</code>).
+          Instead of shrinking desktop grids onto phones, every interactive widget swaps to a native touch architecture across Phone (<code>320-767px</code>, verified on OnePlus 12R), Tablet (<code>768-1023px</code>, <code>820×1180</code>), and Desktop (<code>&gt;=1024px</code>).
         </p>
 
         <div class="cs-screen-grid-3">
@@ -630,47 +509,31 @@ Route (app)                                 Size  First Load JS
         <div class="cs-table-wrap">
           <table class="cs-benchmark-table cs-matrix-table">
             <thead>
-              <tr>
-                <th>Component</th>
-                <th>Phone (320–767px · OnePlus 12R)</th>
-                <th>Tablet (768–1023px · 820×1180)</th>
-                <th>Desktop (&gt;= 1024px)</th>
-              </tr>
+              <tr><th>Component</th><th>Phone (320-767px · OnePlus 12R)</th><th>Tablet (768-1023px · 820×1180)</th><th>Desktop (&gt;= 1024px)</th></tr>
             </thead>
             <tbody>
-              ${compatMatrix
-            .map(
-                (r) => `
+              ${compatMatrix.map((r) => `
                 <tr>
                   <td><strong>${r.area}</strong></td>
                   <td>${r.phone}</td>
                   <td class="text-muted">${r.tablet}</td>
                   <td class="text-muted">${r.desktop}</td>
-                </tr>
-              `
-            )
-            .join('')}
+                </tr>`).join('')}
             </tbody>
           </table>
         </div>
 
         <div class="cs-mobile-benchmarks">
-          ${compatMatrix
-            .map(
-                (r) => `
-              <div class="cs-mob-bench-card">
-                <strong style="color: var(--text-primary); font-size: 0.9rem;">${r.area}</strong>
-                <span style="font-size: 0.8rem; color: var(--accent-blue);"><strong>Phone:</strong> ${r.phone}</span>
-                <span style="font-size: 0.78rem; color: var(--text-muted);"><strong>Tablet:</strong> ${r.tablet}</span>
-                <span style="font-size: 0.78rem; color: var(--text-muted);"><strong>Desktop:</strong> ${r.desktop}</span>
-              </div>
-            `
-            )
-            .join('')}
+          ${compatMatrix.map((r) => `
+            <div class="cs-mob-bench-card">
+              <strong style="color: var(--text-primary); font-size: 0.9rem;">${r.area}</strong>
+              <span style="font-size: 0.8rem; color: var(--accent-blue);"><strong>Phone:</strong> ${r.phone}</span>
+              <span style="font-size: 0.78rem; color: var(--text-muted);"><strong>Tablet:</strong> ${r.tablet}</span>
+              <span style="font-size: 0.78rem; color: var(--text-muted);"><strong>Desktop:</strong> ${r.desktop}</span>
+            </div>`).join('')}
         </div>
       </section>
 
-      <!-- 05. SYSTEM & DUAL-LAYER RENDERING ARCHITECTURE -->
       <section id="cs-sec-arch" class="cs-section-card" aria-labelledby="cs-arch-heading">
         <span class="eyebrow-label text-accent-blue">05 / SYSTEM &amp; DUAL-LAYER RENDERING ARCHITECTURE</span>
         <h2 id="cs-arch-heading" class="heading-card">WebGL2 / R3F Pipeline, Production Routes &amp; Real-World Fixes</h2>
@@ -694,9 +557,6 @@ Route (app)                                 Size  First Load JS
   `;
 }
 
-/* ----------------------------------------------------------------------------
-   5. STANDARD CASE STUDY BUILDER (Google TV)
-   ---------------------------------------------------------------------------- */
 function buildStandardCaseStudyHtml(project) {
     const cs = project.caseStudy;
     const videoMarkup =
@@ -710,8 +570,7 @@ function buildStandardCaseStudyHtml(project) {
           <video class="cs-benchmark-video" controls playsinline preload="metadata" poster="${project.thumbnail || ''}">
             ${cs.videoSources.map((src) => `<source src="${src}" type="video/mp4" />`).join('')}
           </video>
-        </div>
-      `
+        </div>`
             : '';
 
     return `
@@ -807,11 +666,6 @@ function buildStandardCaseStudyHtml(project) {
   `;
 }
 
-/* ----------------------------------------------------------------------------
-   6. INITIALIZATION & RENDERERS
-   ---------------------------------------------------------------------------- */
-let currentProjectFilter = 'all';
-
 document.addEventListener('DOMContentLoaded', () => {
     renderStack('all');
     renderExperience();
@@ -879,7 +733,6 @@ function renderExperience() {
 }
 
 function renderProjects(filter) {
-    currentProjectFilter = filter;
     const container = document.getElementById('projects-grid');
     if (!container) return;
 
@@ -1186,13 +1039,13 @@ function initContactFormValidation() {
         label.textContent = 'Opening Mail Draft…';
 
         const subject = encodeURIComponent(`Portfolio Inquiry from ${nameInput.value.trim()}`);
-        const body = encodeURIComponent(`${msgInput.value.trim()}\n\n— ${nameInput.value.trim()} (${emailInput.value.trim()})`);
+        const body = encodeURIComponent(`${msgInput.value.trim()}\n\n- ${nameInput.value.trim()} (${emailInput.value.trim()})`);
         window.location.href = `mailto:sparshparwani@gmail.com?subject=${subject}&body=${body}`;
 
         setTimeout(() => {
             submitBtn.disabled = false;
             label.textContent = 'Open Email Draft to Sparsh';
-            feedback.textContent = 'Mail draft triggered — or tap "Copy Message + Email" if no local mail client opened.';
+            feedback.textContent = 'Mail draft triggered. Tap "Copy Message + Email" if no local mail client opened.';
             showToast('Mail draft ready');
         }, 450);
     });
