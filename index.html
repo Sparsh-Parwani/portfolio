@@ -4,84 +4,100 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Sparsh Parwani — Frontend Design Engineer (UI/UX &amp; Frontend)</title>
+    <title>Sparsh Parwani — Frontend Design Engineer (UI/UX &amp; Production Code)</title>
     <meta name="description"
-        content="Portfolio of Sparsh Parwani — Frontend Design Engineer who designs in Figma and ships in code." />
+        content="Portfolio of Sparsh Parwani — Frontend Design Engineer bridging Figma design systems and production React, Next.js, TypeScript, and WebGL interfaces." />
     <meta name="theme-color" content="#242424" />
-    <link rel="icon" type="image/png" href="avatar face.png" />
+    <link rel="canonical" href="https://sparshparwaniportfolio.vercel.app/" />
+    <link rel="icon" type="image/png" href="avatar-face.png" />
 
-    <!-- Optically matched web font fallbacks for Artegra Soft Condensed Bold & HF Monorita -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://sparshparwaniportfolio.vercel.app/" />
+    <meta property="og:title" content="Sparsh Parwani — Frontend Design Engineer" />
+    <meta property="og:description"
+        content="Interactive product-as-hero web interfaces, WebGL/3D experiences, and WCAG 2.2 AA design systems built in React, Next.js, TypeScript, and Figma." />
+    <meta property="og:image" content="https://raw.githubusercontent.com/Sparsh-Parwani/spanrail/main/docs/media/desktop-capabilities.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Sparsh Parwani — Frontend Design Engineer" />
+    <meta name="twitter:description"
+        content="Frontend Design Engineer designing in Figma and shipping in React, Next.js, TypeScript, and WebGL." />
+    <meta name="twitter:image" content="https://raw.githubusercontent.com/Sparsh-Parwani/spanrail/main/docs/media/desktop-capabilities.png" />
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-        href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=Fredoka:wdth,wght@87.5,600;87.5,700;100,600;100,700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=Fredoka:wght@600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
         rel="stylesheet" />
 
-    <!-- Stylesheet -->
     <link rel="stylesheet" href="styles.css" />
 </head>
 
 <body>
-    <!-- Accessibility Skip Link -->
     <a href="#main-content" class="skip-link">Skip to main content</a>
-
-    <!-- Custom White Cursor Follower (Desktop Pointer) -->
-    <div id="custom-cursor-ring" class="custom-cursor-ring" aria-hidden="true"></div>
-
-    <!-- Subtle Dot Matrix Canvas Background -->
     <div class="ambient-grid" aria-hidden="true"></div>
 
-    <!-- =====================================================================
-       STICKY GLASS NAVIGATION BAR (Matches Screenshot 1)
-       ===================================================================== -->
     <header class="site-header" role="banner">
         <div class="grid-container header-inner">
-            <!-- Left: Brand Identity with "avatar face" + "Sparsh Parwani" -->
             <a href="#hero" class="brand-ident" id="nav-home-trigger" aria-label="Sparsh Parwani Home">
                 <span class="brand-avatar-wrap">
-                    <img id="nav-avatar-img" src="avatar face.png"
-                        onerror="if(this.src.indexOf('avatar-face.png')===-1){this.src='avatar-face.png';}else if(this.src.indexOf('avatar.png')===-1){this.src='avatar.png';}"
-                        alt="Sparsh Parwani" width="40" height="40" class="pixel-img nav-avatar-face" />
-                    <span class="status-dot" title="Available for roles"></span>
+                    <img id="nav-avatar-img" src="avatar-face.png" alt="Sparsh Parwani" width="40" height="40"
+                        class="pixel-img nav-avatar-face" />
+                    <span class="status-dot" title="Available for freelance &amp; internships"></span>
                 </span>
                 <span class="brand-name">Sparsh Parwani</span>
             </a>
 
-            <!-- Center: Perfectly Centered Navigation Pill -->
             <nav class="primary-nav" aria-label="Primary sections">
+                <a href="#projects" class="nav-link" data-nav="projects">Projects</a>
                 <a href="#about" class="nav-link" data-nav="about">About</a>
                 <a href="#stack" class="nav-link" data-nav="stack">Stack</a>
                 <a href="#experience" class="nav-link" data-nav="experience">Experience</a>
-                <a href="#projects" class="nav-link" data-nav="projects">Projects</a>
                 <a href="#contact" class="nav-link" data-nav="contact">Contact</a>
             </nav>
 
-            <!-- Right: Quick Jump & Resume Link -->
             <div class="header-actions">
                 <button type="button" class="cmd-trigger" id="cmd-palette-trigger" aria-label="Open Quick Jump Menu"
                     aria-haspopup="dialog">
                     <span>Quick Jump</span>
                 </button>
 
-                <a href="https://drive.google.com/drive/folders/1osKAAUSJeGcAlZLXAcwaRn3xbSamkDyc" target="_blank"
-                    rel="noopener noreferrer" class="btn btn-secondary btn-sm" id="header-resume-link">
+                <a href="resume.html" class="btn btn-secondary btn-sm" id="header-resume-link">
                     <span>Resume</span>
                     <span aria-hidden="true">↗</span>
                 </a>
+
+                <button type="button" class="btn-icon-only mobile-menu-btn" id="mobile-menu-trigger"
+                    aria-expanded="false" aria-controls="mobile-nav-drawer" aria-label="Open navigation menu">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <line x1="4" y1="7" x2="20" y2="7"></line>
+                        <line x1="4" y1="12" x2="20" y2="12"></line>
+                        <line x1="4" y1="17" x2="20" y2="17"></line>
+                    </svg>
+                </button>
             </div>
         </div>
+
+        <div id="mobile-nav-backdrop" class="mobile-nav-backdrop" hidden></div>
+        <nav id="mobile-nav-drawer" class="mobile-nav-drawer" aria-label="Mobile navigation" hidden>
+            <div class="grid-container mobile-nav-inner">
+                <a href="#projects" class="mobile-nav-link">Projects</a>
+                <a href="#about" class="mobile-nav-link">About</a>
+                <a href="#stack" class="mobile-nav-link">Stack</a>
+                <a href="#experience" class="mobile-nav-link">Experience</a>
+                <a href="#contact" class="mobile-nav-link">Contact</a>
+                <a href="resume.html" class="btn btn-secondary btn-full mobile-nav-resume">
+                    <span>View &amp; Download Resume</span>
+                    <span aria-hidden="true">↗</span>
+                </a>
+            </div>
+        </nav>
     </header>
 
-    <!-- =====================================================================
-       MAIN PORTFOLIO VIEW (HOME INDEX)
-       ===================================================================== -->
     <main id="main-content" class="home-view">
 
-        <!-- 1. HERO SECTION -->
-        <section id="hero" class="section-hero reveal-section" aria-labelledby="hero-heading">
+        <section id="hero" class="section-hero" aria-labelledby="hero-heading">
             <div class="grid-container hero-grid">
-
-                <!-- Left Column: High-Signal Typography & Direct CTAs -->
                 <div class="hero-content">
                     <div class="eyebrow-row">
                         <span class="status-pill">
@@ -96,49 +112,45 @@
                     </h1>
 
                     <p class="body-copy hero-lead">
-                        Hi, I’m <strong>Sparsh Parwani</strong>. I bridge human-computer interaction, design systems,
-                        and production frontend code—turning complex product flows into crisp, tactile software.
+                        Hi, I’m <strong>Sparsh Parwani</strong>. I bridge Figma design systems and production
+                        React/Next.js code — building interactive product-as-hero web interfaces, WebGL/3D scenes, and
+                        WCAG 2.2 AA multi-device systems.
                     </p>
 
-                    <!-- Primary CTA Group -->
                     <div class="cta-row">
                         <a href="#projects" class="btn btn-primary">
-                            <span>Explore My Projects</span>
+                            <span>Explore Shipped Work</span>
                             <span aria-hidden="true">↓</span>
                         </a>
-                        <button type="button" class="btn btn-surface" data-open-case="google-tv-redesign">
-                            <span class="badge-dot bg-yellow"></span>
-                            <span>Read Google TV Case Study</span>
+                        <button type="button" class="btn btn-surface" data-open-case="spanrail">
+                            <span class="badge-dot bg-mint"></span>
+                            <span>Read Spanrail Case Study</span>
                             <span aria-hidden="true">→</span>
                         </button>
-                        <a href="#contact" class="btn btn-ghost">
-                            <span>Get in Touch</span>
+                        <a href="resume.html" class="btn btn-ghost">
+                            <span>Resume</span>
                         </a>
                     </div>
 
-                    <!-- Quick Proof Strip -->
                     <div class="hero-metrics-strip" role="list" aria-label="Design Engineering focus pillars">
                         <div class="metric-chip" role="listitem">
                             <span class="metric-val text-accent-blue">01</span>
-                            <span class="metric-label">UI/UX Systems &amp; Figma Auto-Layout</span>
+                            <span class="metric-label">Next.js 15, React 19 &amp; Strict TypeScript</span>
                         </div>
                         <div class="metric-chip" role="listitem">
                             <span class="metric-val text-accent-purple">02</span>
-                            <span class="metric-label">React.js, TypeScript &amp; Motion Craft</span>
+                            <span class="metric-label">WebGL2, Three.js &amp; GPU Motion Craft</span>
                         </div>
                         <div class="metric-chip" role="listitem">
                             <span class="metric-val text-accent-mint">03</span>
-                            <span class="metric-label">1:1 Design-to-Code Execution</span>
+                            <span class="metric-label">Figma Systems &amp; WCAG 2.2 AA UX</span>
                         </div>
                     </div>
                 </div>
 
-                <!-- Right Column: Clean Gradient Avatar Showcase Card (Uses "avatar.png") -->
                 <div class="hero-visual-col">
                     <div class="avatar-stage-card">
-                        <!-- Cute Pixel Stickers (Upright Random Rotation Principle) -->
-                        <div class="pixel-sticker sticker-top-left" style="--pin-rot: -7deg;"
-                            title="16-Bit Sparkle Charm" aria-hidden="true">
+                        <div class="pixel-sticker sticker-top-left" style="--pin-rot: -7deg;" aria-hidden="true">
                             <svg viewBox="0 0 16 16" width="44" height="44" shape-rendering="crispEdges">
                                 <rect x="7" y="1" width="2" height="14" fill="#fed02e" />
                                 <rect x="1" y="7" width="14" height="2" fill="#fed02e" />
@@ -149,8 +161,7 @@
                             </svg>
                         </div>
 
-                        <div class="pixel-sticker sticker-top-right" style="--pin-rot: 8deg;" title="Pixel Gamepad Pin"
-                            aria-hidden="true">
+                        <div class="pixel-sticker sticker-top-right" style="--pin-rot: 8deg;" aria-hidden="true">
                             <svg viewBox="0 0 16 16" width="48" height="48" shape-rendering="crispEdges">
                                 <rect x="2" y="4" width="12" height="8" fill="#9686fe" />
                                 <rect x="1" y="5" width="14" height="6" fill="#9686fe" />
@@ -163,8 +174,7 @@
                             </svg>
                         </div>
 
-                        <div class="pixel-sticker sticker-bottom-left" style="--pin-rot: 6deg;"
-                            title="Cozy Matcha Boba Pin" aria-hidden="true">
+                        <div class="pixel-sticker sticker-bottom-left" style="--pin-rot: 6deg;" aria-hidden="true">
                             <svg viewBox="0 0 16 16" width="44" height="44" shape-rendering="crispEdges">
                                 <rect x="7" y="1" width="2" height="4" fill="#46a7fe" />
                                 <rect x="4" y="4" width="8" height="2" fill="#ffffff" />
@@ -175,8 +185,7 @@
                             </svg>
                         </div>
 
-                        <div class="pixel-sticker sticker-bottom-right" style="--pin-rot: -6deg;"
-                            title="Pixel Heart Potion Pin" aria-hidden="true">
+                        <div class="pixel-sticker sticker-bottom-right" style="--pin-rot: -6deg;" aria-hidden="true">
                             <svg viewBox="0 0 16 16" width="46" height="46" shape-rendering="crispEdges">
                                 <rect x="6" y="1" width="4" height="2" fill="#fed02e" />
                                 <rect x="5" y="3" width="6" height="2" fill="#ffffff" />
@@ -188,41 +197,59 @@
                             </svg>
                         </div>
 
-                        <!-- Concentric Inner Frame (Pure Gradient Only + Name, Role, Remote Worldwide) -->
                         <div class="avatar-inner-frame">
                             <div class="avatar-canvas">
-                                <img src="avatar.png" alt="Sparsh Parwani Full Pixel Avatar" width="200" height="200"
+                                <img src="avatar.png" alt="Sparsh Parwani Pixel Avatar" width="200" height="200"
                                     class="hero-avatar-pixel" />
                             </div>
-
                             <div class="avatar-meta-footer">
                                 <strong class="avatar-player-name">Sparsh Parwani</strong>
                                 <span class="avatar-role-line">Frontend Design Engineer</span>
-                                <span class="avatar-location-line">Remote Worldwide</span>
+                                <span class="avatar-location-line">New Delhi · Remote Worldwide</span>
                             </div>
                         </div>
                     </div>
                 </div>
-
             </div>
         </section>
 
-        <!-- ===================================================================
-         2. ABOUT ME SECTION (Matches Screenshots 2 & 3)
-         =================================================================== -->
+        <section id="projects" class="section-block reveal-section" aria-labelledby="projects-heading">
+            <div class="grid-container">
+                <div class="section-header-row">
+                    <div>
+                        <span class="eyebrow-label text-accent-yellow">01 / SELECTED WORK &amp; CASE STUDIES</span>
+                        <h2 id="projects-heading" class="heading-section heading-single-line">
+                            Shipped apps &amp; UI/UX case studies.
+                        </h2>
+                    </div>
+
+                    <div class="projects-controls-wrap">
+                        <div class="concentric-pill-bar" role="tablist" aria-label="Filter projects by category">
+                            <button type="button" class="pill-tab active" role="tab" aria-selected="true"
+                                data-proj-filter="all">All Work</button>
+                            <button type="button" class="pill-tab" role="tab" aria-selected="false"
+                                data-proj-filter="frontend">Frontend + UX</button>
+                            <button type="button" class="pill-tab" role="tab" aria-selected="false"
+                                data-proj-filter="ui-ux">UI/UX Redesign</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="projects-grid" class="projects-grid" aria-live="polite"></div>
+            </div>
+        </section>
+
         <section id="about" class="section-block reveal-section" aria-labelledby="about-heading">
             <div class="grid-container">
                 <div class="section-header-row">
                     <div>
-                        <span class="eyebrow-label text-accent-purple">01 / ABOUT ME</span>
+                        <span class="eyebrow-label text-accent-purple">02 / ABOUT ME</span>
                         <h2 id="about-heading" class="heading-section">
                             Built for taste, speed, and zero-fluff execution.
                         </h2>
                     </div>
 
-                    <!-- Decorative Upright Rotated Pixel Sticker -->
-                    <div class="pixel-sticker section-pin" style="--pin-rot: 5deg;" title="Pixel Cat with Headphones"
-                        aria-hidden="true">
+                    <div class="pixel-sticker section-pin" style="--pin-rot: 5deg;" aria-hidden="true">
                         <svg viewBox="0 0 16 16" width="44" height="44" shape-rendering="crispEdges">
                             <rect x="3" y="3" width="2" height="3" fill="#fed02e" />
                             <rect x="11" y="3" width="2" height="3" fill="#fed02e" />
@@ -236,9 +263,7 @@
                     </div>
                 </div>
 
-                <!-- 12-Column Bento Grid -->
                 <div class="bento-grid">
-                    <!-- Card 1: Core Bio -->
                     <article class="bento-card span-7">
                         <div class="bento-card-top">
                             <span class="pill-badge badge-blue">WHO I AM</span>
@@ -247,20 +272,19 @@
                             I design interfaces in Figma and ship them in production code.
                         </h3>
                         <p class="body-copy">
-                            I am a frontend design engineer who designs in Figma and ships in code. From streaming
-                            interfaces to custom web tools, I turn complex ideas into sharp, usable products. No fluff
-                            and no overpromising. Just direct communication, clean build quality, and consistent
-                            delivery.
+                            I am a frontend design engineer who takes products from research and Figma architecture
+                            straight to deployed React and Next.js code. From AI observability sandboxes with custom
+                            WebGL2 shaders to 10-foot living-room interfaces, I focus on real-device craft,
+                            accessibility, and crisp delivery.
                         </p>
                         <div class="bento-tags-row">
-                            <span class="micro-tag">10-Foot UI &amp; Web Apps</span>
+                            <span class="micro-tag">Interactive Product Heroes</span>
+                            <span class="micro-tag">WebGL2 &amp; 3D UI</span>
                             <span class="micro-tag">Design Systems</span>
-                            <span class="micro-tag">Component Architecture</span>
-                            <span class="micro-tag">WCAG AA Accessibility</span>
+                            <span class="micro-tag">WCAG 2.2 AA</span>
                         </div>
                     </article>
 
-                    <!-- Card 2: Quick Telemetry (Matches Screenshot 3 with Generous Spacing) -->
                     <article class="bento-card span-5 telemetry-card">
                         <div class="bento-card-top">
                             <span class="pill-badge badge-mint">QUICK TELEMETRY</span>
@@ -268,24 +292,23 @@
                         <dl class="telemetry-list">
                             <div class="telemetry-row">
                                 <dt>Base Location</dt>
-                                <dd>New Delhi, India / Remote Worldwide</dd>
+                                <dd>New Delhi, India / Remote</dd>
                             </div>
                             <div class="telemetry-row">
                                 <dt>Primary Craft</dt>
-                                <dd>UI/UX Design + Frontend Eng</dd>
+                                <dd>UI/UX + Frontend Engineering</dd>
                             </div>
                             <div class="telemetry-row">
-                                <dt>Next Horizon</dt>
-                                <dd>Backend APIs &amp; Distributed DBs</dd>
+                                <dt>Availability</dt>
+                                <dd>Freelance &amp; Internships</dd>
                             </div>
                             <div class="telemetry-row">
-                                <dt>Current Sprint</dt>
-                                <dd>Shipping 4 Frontend + UX Projects</dd>
+                                <dt>Build Pipeline</dt>
+                                <dd>2 Shipped · 3 More In Sprint</dd>
                             </div>
                         </dl>
                     </article>
 
-                    <!-- Card 3: My Workflow (Matches Screenshot 2 with Fixed Arrow Alignment) -->
                     <article class="bento-card span-12 workflow-card-container">
                         <div class="bento-card-top">
                             <span class="pill-badge badge-purple">MY WORKFLOW</span>
@@ -294,9 +317,9 @@
                             <div class="workflow-step">
                                 <span class="step-num bg-blue">01</span>
                                 <div class="workflow-step-text">
-                                    <h3 class="heading-card-sm">Market &amp; Company Research</h3>
-                                    <p class="caption-copy">Study the company, the industry space, and real user
-                                        friction before touching the canvas.</p>
+                                    <h3 class="heading-card-sm">Market &amp; Domain Research</h3>
+                                    <p class="caption-copy">Study the buyer, product domain, and real user friction
+                                        before touching the canvas.</p>
                                 </div>
                             </div>
 
@@ -305,9 +328,9 @@
                             <div class="workflow-step">
                                 <span class="step-num bg-purple">02</span>
                                 <div class="workflow-step-text">
-                                    <h3 class="heading-card-sm">Law-Driven Figma Redesign</h3>
-                                    <p class="caption-copy">Rebuild the interface in Figma following strict product
-                                        design laws and clean visual hierarchy.</p>
+                                    <h3 class="heading-card-sm">System-Driven Architecture</h3>
+                                    <p class="caption-copy">Define tokens, fluid multi-device layouts, and WCAG 2.2 AA
+                                        hierarchy in Figma and code.</p>
                                 </div>
                             </div>
 
@@ -316,9 +339,9 @@
                             <div class="workflow-step">
                                 <span class="step-num bg-mint">03</span>
                                 <div class="workflow-step-text">
-                                    <h3 class="heading-card-sm">Frontend Code &amp; Deployment</h3>
-                                    <p class="caption-copy">Ship production HTML, Tailwind CSS, React.js, and TypeScript
-                                        with Node.js, live on Vercel or Framer.</p>
+                                    <h3 class="heading-card-sm">Production Code &amp; Real-Device QA</h3>
+                                    <p class="caption-copy">Ship strict TypeScript, Next.js, Tailwind, and WebGL —
+                                        verified on real mobile, tablet, and desktop hardware.</p>
                                 </div>
                             </div>
                         </div>
@@ -327,14 +350,11 @@
             </div>
         </section>
 
-        <!-- ===================================================================
-         3. TECH STACK SECTION
-         =================================================================== -->
         <section id="stack" class="section-block reveal-section" aria-labelledby="stack-heading">
             <div class="grid-container">
                 <div class="section-header-row">
                     <div>
-                        <span class="eyebrow-label text-accent-blue">02 / MY TECH STACK &amp; TOOLKIT</span>
+                        <span class="eyebrow-label text-accent-blue">03 / MY TECH STACK &amp; TOOLKIT</span>
                         <h2 id="stack-heading" class="heading-section">
                             Modern tools I use to design, build, and ship.
                         </h2>
@@ -344,11 +364,11 @@
                         <button type="button" class="pill-tab active" role="tab" aria-selected="true"
                             data-stack-filter="all">All Tools</button>
                         <button type="button" class="pill-tab" role="tab" aria-selected="false"
-                            data-stack-filter="frontend">01 Frontend Engineering</button>
+                            data-stack-filter="frontend">01 Frontend &amp; 3D</button>
                         <button type="button" class="pill-tab" role="tab" aria-selected="false"
-                            data-stack-filter="design">02 UI/UX &amp; Design Systems</button>
+                            data-stack-filter="design">02 UI/UX &amp; Systems</button>
                         <button type="button" class="pill-tab" role="tab" aria-selected="false"
-                            data-stack-filter="ai">03 AI-Native Workflow</button>
+                            data-stack-filter="architecture">03 Architecture &amp; QA</button>
                     </div>
                 </div>
 
@@ -356,21 +376,17 @@
             </div>
         </section>
 
-        <!-- ===================================================================
-         4. EXPERIENCE SECTION
-         =================================================================== -->
         <section id="experience" class="section-block reveal-section" aria-labelledby="experience-heading">
             <div class="grid-container">
                 <div class="section-header-row">
                     <div>
-                        <span class="eyebrow-label text-accent-mint">03 / EXPERIENCE &amp; MILESTONES</span>
+                        <span class="eyebrow-label text-accent-mint">04 / EXPERIENCE &amp; MILESTONES</span>
                         <h2 id="experience-heading" class="heading-section">
                             Where I’ve contributed and grown.
                         </h2>
                     </div>
 
-                    <div class="pixel-sticker section-pin" style="--pin-rot: -7deg;" title="Mechanical Keycap Pin"
-                        aria-hidden="true">
+                    <div class="pixel-sticker section-pin" style="--pin-rot: -7deg;" aria-hidden="true">
                         <svg viewBox="0 0 16 16" width="44" height="44" shape-rendering="crispEdges">
                             <rect x="2" y="3" width="12" height="10" fill="#46a7fe" />
                             <rect x="4" y="4" width="8" height="7" fill="#ffffff" />
@@ -383,43 +399,10 @@
             </div>
         </section>
 
-        <!-- ===================================================================
-         5. PROJECTS & CASE STUDIES SECTION
-         =================================================================== -->
-        <section id="projects" class="section-block reveal-section" aria-labelledby="projects-heading">
-            <div class="grid-container">
-                <div class="section-header-row">
-                    <div>
-                        <span class="eyebrow-label text-accent-yellow">04 / SELECTED WORK &amp; CASE STUDIES</span>
-                        <h2 id="projects-heading" class="heading-section">
-                            Deep-dive case studies &amp; shipped interfaces.
-                        </h2>
-                    </div>
-
-                    <div class="projects-controls-wrap">
-                        <div class="concentric-pill-bar" role="tablist" aria-label="Filter projects by category">
-                            <button type="button" class="pill-tab active" role="tab" aria-selected="true"
-                                data-proj-filter="all">All Work</button>
-                            <button type="button" class="pill-tab" role="tab" aria-selected="false"
-                                data-proj-filter="ui-ux">UI/UX Redesign</button>
-                            <button type="button" class="pill-tab" role="tab" aria-selected="false"
-                                data-proj-filter="frontend">Frontend + UX</button>
-                        </div>
-                    </div>
-                </div>
-
-                <div id="projects-grid" class="projects-grid" aria-live="polite"></div>
-            </div>
-        </section>
-
-        <!-- ===================================================================
-         6. CONTACT ME & RESUME HUB
-         =================================================================== -->
         <section id="contact" class="section-block reveal-section" aria-labelledby="contact-heading">
             <div class="grid-container">
                 <div class="contact-card-shell">
-                    <div class="pixel-sticker sticker-contact-corner" style="--pin-rot: 7deg;"
-                        title="Pixel Love Letter Pin" aria-hidden="true">
+                    <div class="pixel-sticker sticker-contact-corner" style="--pin-rot: 7deg;" aria-hidden="true">
                         <svg viewBox="0 0 16 16" width="48" height="48" shape-rendering="crispEdges">
                             <rect x="1" y="3" width="14" height="10" fill="#ffffff" />
                             <rect x="2" y="4" width="12" height="8" fill="#fed02e" />
@@ -437,12 +420,12 @@
                                 Let’s build something people love to use.
                             </h2>
                             <p class="body-copy">
-                                Available for <strong>Fixed-Price MVP Sprints & Landing Page Builds (5–10 Day Turnaround)</strong>
-                                    and <strong>Open to Frontend Design Engineer Roles & Retainers.</strong> Click any channel below or copy my details directly.
+                                Available for <strong>Fixed-Price Interactive Landing Page &amp; MVP Sprints (5–10 Day
+                                    Turnaround)</strong> and <strong>Frontend Design Engineer Internships &amp;
+                                    Retainers.</strong> Click any channel below or view my interactive resume directly.
                             </p>
 
                             <div class="channels-bento">
-                                <!-- 1. Gmail -->
                                 <div class="channel-item">
                                     <div class="channel-meta">
                                         <span class="channel-tag text-accent-blue">GMAIL</span>
@@ -455,20 +438,18 @@
                                     </button>
                                 </div>
 
-                                <!-- 2. Phone -->
                                 <div class="channel-item">
                                     <div class="channel-meta">
                                         <span class="channel-tag text-accent-mint">PHONE</span>
                                         <a href="tel:+917503509313" class="channel-val tabular-nums" id="phone-text">+91
-                                            7503509313</a>
+                                            75035 09313</a>
                                     </div>
-                                    <button type="button" class="btn-copy" data-copy="+91 7503509313"
+                                    <button type="button" class="btn-copy" data-copy="+91 75035 09313"
                                         aria-label="Copy Phone number">
                                         Copy
                                     </button>
                                 </div>
 
-                                <!-- 3. LinkedIn -->
                                 <a href="https://www.linkedin.com/in/sparsh-parwani" target="_blank"
                                     rel="noopener noreferrer" class="channel-item channel-link-card">
                                     <div class="channel-meta">
@@ -478,7 +459,6 @@
                                     <span class="channel-arrow" aria-hidden="true">↗</span>
                                 </a>
 
-                                <!-- 4. GitHub -->
                                 <a href="https://github.com/Sparsh-Parwani" target="_blank" rel="noopener noreferrer"
                                     class="channel-item channel-link-card">
                                     <div class="channel-meta">
@@ -488,7 +468,6 @@
                                     <span class="channel-arrow" aria-hidden="true">↗</span>
                                 </a>
 
-                                <!-- 5. Behance -->
                                 <a href="https://www.behance.net/sparshparwani1" target="_blank"
                                     rel="noopener noreferrer" class="channel-item channel-link-card">
                                     <div class="channel-meta">
@@ -498,13 +477,10 @@
                                     <span class="channel-arrow" aria-hidden="true">↗</span>
                                 </a>
 
-                                <!-- 6. Google Drive Resume -->
-                                <a href="https://drive.google.com/drive/folders/1osKAAUSJeGcAlZLXAcwaRn3xbSamkDyc"
-                                    target="_blank" rel="noopener noreferrer"
-                                    class="channel-item channel-link-card resume-highlight-card">
+                                <a href="resume.html" class="channel-item channel-link-card resume-highlight-card">
                                     <div class="channel-meta">
                                         <span class="channel-tag text-accent-mint">RESUME</span>
-                                        <span class="channel-val">View / Download CV </span>
+                                        <span class="channel-val">View &amp; Download PDF</span>
                                     </div>
                                     <span class="channel-arrow" aria-hidden="true">↗</span>
                                 </a>
@@ -520,31 +496,37 @@
 
                                 <div class="field-group">
                                     <label for="sender-name" class="field-label">Your Name / Team</label>
-                                    <input type="text" id="sender-name" name="name" class="field-input"
-                                        placeholder="e.g. Priya Sharma · Design Lead" required
+                                    <input type="text" id="sender-name" name="name" autocomplete="name"
+                                        class="field-input" placeholder="e.g. Alex Rivera · Engineering Lead" required
                                         aria-describedby="name-error" />
                                     <span id="name-error" class="field-error" role="alert" aria-live="polite"></span>
                                 </div>
 
                                 <div class="field-group">
                                     <label for="sender-email" class="field-label">Your Email</label>
-                                    <input type="email" id="sender-email" name="email" class="field-input"
-                                        placeholder="priya@company.com" required aria-describedby="email-error" />
+                                    <input type="email" id="sender-email" name="email" inputmode="email"
+                                        autocomplete="email" autocapitalize="none" spellcheck="false"
+                                        class="field-input" placeholder="alex@company.com" required
+                                        aria-describedby="email-error" />
                                     <span id="email-error" class="field-error" role="alert" aria-live="polite"></span>
                                 </div>
 
                                 <div class="field-group">
                                     <label for="sender-msg" class="field-label">Project or Role Details</label>
                                     <textarea id="sender-msg" name="message" rows="3" class="field-input"
-                                        placeholder="Hey Sparsh, loved the Google TV 10-foot UI redesign. Let's chat about..."
-                                        required aria-describedby="msg-error"></textarea>
+                                        placeholder="Hey Sparsh, saw Spanrail and wanted to chat about..." required
+                                        aria-describedby="msg-error"></textarea>
                                     <span id="msg-error" class="field-error" role="alert" aria-live="polite"></span>
                                 </div>
 
-                                <button type="submit" id="contact-submit-btn" class="btn btn-primary btn-full">
-                                    <span class="btn-label">Send Dispatch to Sparsh</span>
-                                    <span class="btn-spinner" aria-hidden="true"></span>
-                                </button>
+                                <div class="form-actions-stack">
+                                    <button type="submit" id="contact-submit-btn" class="btn btn-primary btn-full">
+                                        <span class="btn-label">Open Email Draft to Sparsh</span>
+                                    </button>
+                                    <button type="button" id="copy-inquiry-btn" class="btn btn-ghost btn-full">
+                                        <span>Copy Message + Email Instead</span>
+                                    </button>
+                                </div>
                                 <p id="form-status-feedback" class="form-feedback" aria-live="polite"></p>
                             </form>
                         </div>
@@ -555,15 +537,10 @@
 
     </main>
 
-    <!-- =====================================================================
-       SEPARATE DEDICATED CASE STUDY PAGE VIEW
-       (Compact Single-Line Top Bar with Icon Buttons + Left-Shifted Index)
-       ===================================================================== -->
     <article id="case-study-view" class="case-study-page" hidden aria-labelledby="cs-title">
         <div class="cs-sticky-bar">
             <div class="cs-wide-container cs-bar-inner">
                 <div class="cs-bar-left">
-                    <!-- Back to Portfolio as sleek icon button -->
                     <button type="button" class="btn-icon-only" id="close-case-study-btn" aria-label="Back to Portfolio"
                         title="Back to Portfolio (Esc)">
                         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
@@ -575,37 +552,29 @@
 
                     <div class="cs-breadcrumb">
                         <span class="text-muted">Projects /</span>
-                        <strong id="cs-crumb-title">Google TV UI/UX Redesign</strong>
+                        <strong id="cs-crumb-title">Case Study</strong>
                     </div>
                 </div>
 
-                <!-- Right: Only Interactive Figma Prototype is full text; Community & GitHub are icons -->
                 <div class="cs-bar-links" id="cs-bar-actions"></div>
             </div>
         </div>
 
-        <!-- Wider Left-Shifted Container for Case Study Index & Main Article -->
         <div class="cs-wide-container cs-layout-grid" id="cs-dynamic-content"></div>
     </article>
 
-    <!-- =====================================================================
-       QUICK JUMP MODAL
-       ===================================================================== -->
     <dialog id="cmd-dialog" class="cmd-modal" aria-label="Quick Jump Menu">
         <div class="cmd-modal-box">
             <div class="cmd-search-bar">
                 <span class="cmd-search-icon" aria-hidden="true">→</span>
                 <input type="text" id="cmd-input" class="cmd-input"
-                    placeholder="Jump to section, open Google TV case study, or copy email..." autocomplete="off" />
+                    placeholder="Jump to section, open Spanrail or Google TV, view resume..." autocomplete="off" />
                 <button type="button" class="kbd-tag cmd-close-btn" id="cmd-close-btn">ESC</button>
             </div>
             <div id="cmd-results" class="cmd-results-list" role="listbox"></div>
         </div>
     </dialog>
 
-    <!-- =====================================================================
-       FOOTER (Exact Copyright + Up-Pointing Back-to-Top Arrow Button)
-       ===================================================================== -->
     <footer class="site-footer" role="contentinfo">
         <div class="grid-container footer-inner">
             <p class="footer-copy">© 2026 Sparsh Parwani · All rights reserved.</p>
@@ -619,10 +588,7 @@
         </div>
     </footer>
 
-    <!-- Toast Notification for Copy Actions -->
     <div id="toast-region" class="toast-region" aria-live="polite" aria-atomic="true"></div>
-
-    <!-- Application Script -->
     <script src="app.js"></script>
 </body>
 
